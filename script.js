@@ -87,22 +87,3 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
-// Automatically Add Download CV Button
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    const heroButtons = document.querySelector(".hero-buttons");
-
-    if (heroButtons && !document.getElementById("cvDownloadBtn")) {
-
-        const cvButton = document.createElement("a");
-
-        cvButton.id = "cvDownloadBtn";
-        cvButton.href = "Hasnain_CV.pdf";
-        cvButton.download = "Hasnain_CV.pdf";
-        cvButton.textContent = "Download CV ↓";
-
-        heroButtons.appendChild(cvButton);
-    }
-
-});
